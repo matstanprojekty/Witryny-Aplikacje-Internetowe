@@ -1,0 +1,17 @@
+header {
+    text-align: center;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+}
+
+section a {
+    width: 30%;
+}
+
+section img {
+    width: 100%;
+    height: auto;
+}
